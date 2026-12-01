@@ -1,0 +1,33 @@
+
+# ==============================
+# Java / Gradle / Spring Boot
+# ==============================
+**/.gradle/
+**/build/
+**/out/
+*.class
+*.log
+
+# IntelliJ IDEA
+**/.idea/
+**/*.iml
+
+# ==============================
+# React / Node / Vite
+# ==============================
+**/node_modules/
+**/dist/
+**/coverage/
+
+# ==============================
+# Environment variables / Secrets
+# ==============================
+**/.env
+**/.env.*
+!**/.env.example
+
+# ==============================
+# Operating system
+# ==============================
+.DS_Store
+Thumbs.db

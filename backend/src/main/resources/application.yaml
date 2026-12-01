@@ -1,0 +1,36 @@
+
+spring:
+  application:
+    name: purchase-management
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/procure_db
+    username: carlos
+    password: ${DB_PASSWORD:dev_password}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+
+  flyway:
+    enabled: true
+
+server:
+  port: 8080
+
+app:
+  bootstrap:
+    admin:
+      username: admin
+      email: admin@demo.local
+      password: ${BOOTSTRAP_ADMIN_PASSWORD:}
+
+  jwt:
+    issuer: procure-api
+    access-token-ttl: 15m
+    secret: ${JWT_SECRET:}
