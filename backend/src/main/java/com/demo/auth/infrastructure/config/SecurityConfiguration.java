@@ -61,7 +61,7 @@ public class SecurityConfiguration {
                 List.of(
                         "http://localhost:5173",
                         "https://fullstack-vendors.vercel.app"
-                ),
+                )
         );
 
         corsConfiguration.setAllowedMethods(
