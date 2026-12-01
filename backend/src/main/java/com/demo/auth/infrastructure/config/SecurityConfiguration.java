@@ -58,7 +58,10 @@ public class SecurityConfiguration {
         CorsConfiguration corsConfiguration = new CorsConfiguration();
 
         corsConfiguration.setAllowedOrigins(
-                List.of("http://localhost:5173")
+                List.of(
+                        "http://localhost:5173",
+                        "https://fullstack-vendors.vercel.app"
+                ),
         );
 
         corsConfiguration.setAllowedMethods(
